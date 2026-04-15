@@ -22,4 +22,4 @@
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=amnamudassir2008&show_icons=true&locale=en&layout=compact" alt="amnamudassir2008" /></p>
 
  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amnamudassir2008&" alt="amnamudassir2008" /> 
- <img width="1000" height="620" align="center" alt="animated girl" src="https://github.com/user-attachments/assets/9c2d1bef-0c04-4fa1-b5e0-3e803257ff97" />
+ <img width="800" height="420" align="center" alt="animated girl" src="https://github.com/user-attachments/assets/9c2d1bef-0c04-4fa1-b5e0-3e803257ff97" />
