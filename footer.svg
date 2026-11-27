@@ -1,1 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Let's build something amazing together">
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
 
+  <rect width="1200" height="220" rx="16" fill="#0a090d"/>
+
+  <g opacity="0.5">
+    <path fill="url(#wave)" d="M-200 140 C -50 90, 100 190, 250 140 S 550 90, 700 140 S 1000 190, 1150 140 S 1300 90, 1400 140 L1400 220 L-200 220 Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 300 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g opacity="0.3">
+    <path fill="#7c3aed" d="M-200 160 C -40 120, 120 200, 280 160 S 600 120, 760 160 S 1080 200, 1240 160 S 1400 120, 1500 160 L1500 220 L-200 220 Z">
+      <animateTransform attributeName="transform" type="translate" values="300 0; 0 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <text x="600" y="78" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="36" font-weight="700" fill="url(#txt)">
+    Let's build something amazing together 🚀
+  </text>
+  <text x="600" y="112" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#d8b4fe">
+    amna-portfolio-beryl.vercel.app
+  </text>
+</svg>
